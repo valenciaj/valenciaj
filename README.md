@@ -1,0 +1,29 @@
+# Hola, soy Javier Valencia 👋
+
+**Director técnico, desarrollador de software e ingeniero VoIP en [VoIPer Telecom](https://voiper.es).**
+Vivo en Mijas Costa, Málaga.
+
+Llevo más de veinticinco años desarrollando software profesional, sobre todo facturación para telecomunicaciones y ERP+CRM a medida. Los últimos quince los he dedicado también a diseñar, desplegar y mantener infraestructura en producción.
+
+## Proyectos
+
+- **[VoIPer Telecom](https://voiper.es)**: toda la plataforma tecnológica de la empresa, desarrollada desde cero con software libre. Incluye servidores, red de voz, ERP de facturación, API REST, WebRTC y webhooks.
+- **[TimeAtWork](https://timeatwork.net)**: SaaS de registro horario adaptado a la normativa laboral española.
+- **[VOT](https://vot.voiper.es)**: SaaS para desplegar bots conversacionales con IA en WhatsApp, Telegram, Instagram, Slack, web y otros canales.
+
+## Con qué trabajo a diario
+
+| | |
+|---|---|
+| **Lenguajes y frameworks** | Ruby, Ruby on Rails, Go, Crystal |
+| **VoIP** | Asterisk, Kamailio, SIPWise C5 CE |
+| **Bases de datos** | PostgreSQL, MariaDB, ClickHouse |
+| **Sistemas** | Debian |
+
+## Blog
+
+En [javiervalencia.net](https://javiervalencia.net) escribo de Rails, Go, bases de datos, DevOps y VoIP, y también de cine, comida y vida en Mijas.
+
+## Contacto
+
+[Web](https://javiervalencia.net/sobre-mi) · [Telegram](https://t.me/valenciajavier) · [X](https://x.com/nvelpc2)
