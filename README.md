@@ -15,7 +15,7 @@ Llevo más de veinticinco años desarrollando software profesional, sobre todo f
 
 | | |
 |---|---|
-| **Lenguajes y frameworks** | Ruby, Ruby on Rails, Go, Crystal |
+| **Lenguajes y frameworks** | Ruby, Ruby on Rails, Go, Crystal, Rust, ReactJS |
 | **VoIP** | Asterisk, Kamailio, SIPWise C5 CE |
 | **Bases de datos** | PostgreSQL, MariaDB, ClickHouse |
 | **Sistemas** | Debian |
