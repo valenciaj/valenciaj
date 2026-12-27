@@ -9,9 +9,9 @@ Llevo más de veinticinco años desarrollando software profesional, sobre todo f
 
 ## Proyectos
 
-- **[VoIPer Telecom](https://voiper.es)**: toda la plataforma tecnológica de la empresa, desarrollada desde cero con software libre. Incluye servidores, red de voz, ERP de facturación, API REST, WebRTC y webhooks.
-- **[TimeAtWork](https://timeatwork.net)**: SaaS de registro horario adaptado a la normativa laboral española.
-- **[VOT](https://vot.voiper.es)**: SaaS para desplegar bots conversacionales con IA en WhatsApp, Telegram, Instagram, Slack, web y otros canales.
+- **[VoIPer Telecom](https://voiper.es)**: toda la plataforma tecnológica de la empresa, desarrollada desde cero con software libre. Incluye servidores, red de voz, ERP de facturación, API REST, WebRTC y webhooks. Su panel de gestión procesa [unos 12.400 trabajos en segundo plano al día](https://javiervalencia.net/post/maestria-en-solid-queue-de-rails).
+- **[TimeAtWork](https://timeatwork.net)**: SaaS de registro horario adaptado a la normativa laboral española, con cuatro perfiles de acceso: empleados, encargados, asesorías y asesores.
+- **[VOT](https://vot.voiper.es)**: SaaS para desplegar bots conversacionales con IA en 12 canales desde un único panel, entre ellos WhatsApp, Telegram, Instagram, Slack y web.
 
 ## Con qué trabajo a diario
 
