@@ -1,0 +1,29 @@
+name: Últimos artículos del blog
+
+on:
+  schedule:
+    # Cada día a las 9:17 en España (10:17 en verano); el blog publica a las 9:00
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/actualizar_blog.py
+      - name: Guardar si hay cambios
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar últimos artículos del blog" README.md
+          git pull --rebase
+          git push
