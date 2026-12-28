@@ -9,9 +9,9 @@ I've been building software professionally for over twenty-five years, mostly te
 
 ## Projects
 
-- **[VoIPer Telecom](https://voiper.es)**: the company's entire technology platform, built from scratch with free software.
-- **[TimeAtWork](https://timeatwork.net)**: time-tracking SaaS designed for Spanish labour regulations.
-- **[VOT](https://vot.voiper.es)**: SaaS for deploying AI chatbots on WhatsApp, Telegram, Instagram, Slack, the web and other channels.
+- **[VoIPer Telecom](https://voiper.es)**: the company's entire technology platform, built from scratch with free software. Its management panel processes [around 12,400 background jobs a day](https://javiervalencia.net/post/maestria-en-solid-queue-de-rails).
+- **[TimeAtWork](https://timeatwork.net)**: time-tracking SaaS designed for Spanish labour regulations, with four access profiles: employees, managers, advisory firms and advisers.
+- **[VOT](https://vot.voiper.es)**: SaaS for deploying AI chatbots on 12 channels from a single dashboard, including WhatsApp, Telegram, Instagram, Slack and the web.
 
 ## Tech I use daily
 
