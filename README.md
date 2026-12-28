@@ -29,11 +29,11 @@ En [javiervalencia.net](https://javiervalencia.net) escribo de Rails, Go, bases 
 Lo último que he publicado:
 
 <!-- blog:inicio -->
+- [Anatomía de Rails (I): el modelo, de la migración al último predicado](https://javiervalencia.net/post/anatomia-de-rails-i-el-modelo) · 28/12/2026
 - [Qdrant a fondo: base de datos vectorial para búsqueda semántica y RAG](https://javiervalencia.net/post/qdrant-base-de-datos-vectorial) · 22/12/2026
 - [Maestría en Solid Queue de Rails](https://javiervalencia.net/post/maestria-en-solid-queue-de-rails) · 21/12/2026
 - [Qué trae de nuevo Rails 8.1: jobs que se reanudan, CI en local y eventos](https://javiervalencia.net/post/novedades-de-la-ultima-version-de-rails) · 18/12/2026
 - [Qué trae de nuevo Ruby: un año de 4.0 y lo que llega con la 4.1](https://javiervalencia.net/post/novedades-de-la-ultima-version-de-ruby) · 17/12/2026
-- [Me he quitado el 100 % de la deuda técnica en los proyectos de la empresa gracias a Claude; te explico cómo](https://javiervalencia.net/post/deuda-tecnica-a-cero-con-claude) · 16/12/2026
 <!-- blog:fin -->
 
 ## Contacto
